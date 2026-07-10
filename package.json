@@ -6,7 +6,7 @@
     "start": "node-red --userDir ./node-red-data"
   },
   "dependencies": {
-    "node-red": "^4.1.8",
+    "node-red": "^5.0.1",
     "node-red-contrib-aedes": "~0.11.0",
     "node-red-dashboard": "~3.6.5"
   }
